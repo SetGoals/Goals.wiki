@@ -1,4 +1,4 @@
-* Authenticity
+*               Authenticity
 * 		Achievement
 * 		Adventure
 * 		Authority

@@ -8,7 +8,7 @@ Personal traits positive
 * 		Courage and confidence can help a person choose to do what is right in tough situations.
 * 		Loyalty is a good quality to possess; it will help others decide that you are trustworthy.
 * 		Being adventurous and fearless can empower you to be willing to take chances.
-* 		Having an imaginative and creative nature can help you come up with innovative ideas and unique solutions.
+* 	    Having an imaginative and creative nature can help you come up with innovative ideas and unique solutions.
 * 		Being helpful to others is a personality trait that will cause others to see you as indispensable.
 * 		Being meticulous and precise means that you're careful and conscientious.
 * 		A person who is optimistic tends to look for the bright side of situations rather than forcing on the negative.

@@ -25,3 +25,13 @@ would like to be able to link / remove an ongoing goal(s) to a long term goal th
 would like to be able to track their progress of each;
 - individual ongoing habit (completed total / missed / when they were missed) and; 
 - long term goal ( success / progress / completion % / projected completion against goal completion date)
+
+RE:[Habit](https://dictionary.cambridge.org/dictionary/english/habit)
+
+I think habit may not be something you can complete, rather something unconscious or habitual that you do without much thought or planning or effort. Regular practice can create a habit. Good habits are learned or trained for, built or inherent in a person. 
+
+Ongoing goals are more about not yet having completed a task or a task that continues to exist, happen or develop.
+
+Maybe in development is more useful?
+ 
+

@@ -1,1 +1,2 @@
-Mind Maps
+Value Mind Map
+Goal Mind Map
